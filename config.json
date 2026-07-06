@@ -1,0 +1,11 @@
+{
+    "source_path": "F:/mc/11",
+    "local_enabled": true,
+    "usb_enabled": false,
+    "local_path": "F:/mc/22",
+    "usb_path": "F:/mc/33",
+    "security_enabled": true,
+    "last_usb_backup_time": 1769440294.8049726,
+    "auto_start": true,
+    "first_run": false
+}

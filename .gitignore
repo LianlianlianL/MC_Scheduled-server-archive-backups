@@ -1,0 +1,28 @@
+# IDE 缓存
+.trae/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# 运行日志与锁文件
+*.log
+security.lock
+mc_guard.log
+
+# 调试输出
+debug_src/
+build/
+dist/
+*.spec.bak
+
+# 根目录 exe 已收录到 releases/，避免重复
+/MCBackupGuard.exe
+/MCGuard_Setup*.exe
+
+# 本地配置（保留 config.json 作为模板）
+config.local.json
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
